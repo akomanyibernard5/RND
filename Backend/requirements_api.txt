@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+rank_bm25
+nltk
+newspaper3k
+requests
+lxml_html_clean
+sentence-transformers
+torch
+transformers
+numpy
